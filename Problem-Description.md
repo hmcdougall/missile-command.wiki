@@ -1,2 +1,4 @@
 ## Missile Command
-Missile Command is a 1980 game created by Atari. In the original game, a player has six cities to defend from enemy missile attacks. the player can shoot missiles from 
+Missile Command is a 1980 game created by Atari. In the original game, a player has six cities to defend from enemy missile attacks. the player can shoot missiles from their base.
+
+The project aimed to build Missile Command in Verilog HDL using Quartus to be implemented on an FPGA.  
