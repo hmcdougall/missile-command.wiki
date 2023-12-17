@@ -4,7 +4,7 @@ This project was completed by Hannah McDougall and William Metzger in Fall 2023 
 
 # Index
 
-[Problem Description](https://github.com/hmcdougall/missile-command/wiki/Problem-Description)
+[Problem Description](https://github.com/hmcdougall/missile-command/wiki/A:-Problem-Description)
 
 [Background Information]('https://github.com/hmcdougall/missile-command/wiki/B)-Background-Information')
 
