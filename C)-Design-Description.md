@@ -1,10 +1,10 @@
-Finite State Machine Over View:
+# Finite State Machine Over View:
 
 
 
-State Descriptions Simplified:
+# State Descriptions Simplified:
 
-Player Input Implementations:
+# Player Input Implementations:
 
 
 
