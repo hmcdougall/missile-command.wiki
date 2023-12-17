@@ -6,10 +6,10 @@ This project was completed by Hannah McDougall and William Metzger in Fall 2023 
 
 [Problem Description](https://github.com/hmcdougall/missile-command/wiki/A:-Problem-Description)
 
-[Background Information]('https://github.com/hmcdougall/missile-command/wiki/B)-Background-Information')
+[Background Information](https://github.com/hmcdougall/missile-command/wiki/B:-Background-Information)
 
-[Design Description](https://github.com/hmcdougall/missile-command/wiki/C)-Design-Description)
+[Design Description](https://github.com/hmcdougall/missile-command/wiki/C:-Design-Description)
 
-[Results](https://github.com/hmcdougall/missile-command/wiki/D)-Results)
+[Results](https://github.com/hmcdougall/missile-command/wiki/D:-Results)
 
-[Conclusion](https://github.com/hmcdougall/missile-command/wiki/E)-Conclusion)
+[Conclusion](https://github.com/hmcdougall/missile-command/wiki/E:-Conclusion)
