@@ -16,6 +16,6 @@ The project aimed to build a simplified Missile Command in Verilog HDL using Qua
 
 1. Basic VGA Output & Initial Graphics: (H)
 2. Game Finite State Machine: (H)
-3. Enemy Missile Spawning: (W)
+3. Enemy Missile Spawning: 
 4. Player Input: (W)
 5. Hit Detection: (H&W)
