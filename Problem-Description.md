@@ -1,9 +1,7 @@
 # Missile Command
-The project aimed to build Missile Command in Verilog HDL using Quartus to be implemented on an FPGA.
+The project aimed to build a simplified Missile Command in Verilog HDL using Quartus to be implemented on a FPGA. 
 
 # Design Process
-
-
 
 
 ## Elements to be implemented
@@ -16,8 +14,8 @@ The project aimed to build Missile Command in Verilog HDL using Quartus to be im
 
 ## Development Steps 
 
-1. Basic VGA Output & Initial Graphics:
-2. Game Finite State Machine:
-3. Enemy Missile Spawning:
-4. Player Input:
-5. Hit Detection:
+1. Basic VGA Output & Initial Graphics: (H)
+2. Game Finite State Machine: (H)
+3. Enemy Missile Spawning: (W)
+4. Player Input: (W)
+5. Hit Detection: (H&W)
