@@ -5,4 +5,4 @@ The most complicated part of this project was...
 
 Citations:
 The VGA modules came from Claire Hopfensperger who got them from Sonny Grooms who originally got them from Obed Amaning-Yeboah
-The PS2 module came from http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.htm
+The PS2 module came from http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.html
