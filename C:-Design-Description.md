@@ -13,8 +13,6 @@ A finite state machine (FSM) was used to control the steps required to build Mis
     7. Check game over conditions
 4. Display game over screen
 
-# State Descriptions Simplified:
-
 
 # Player Input Implementations:
 The project has 2 partial implementations and 1 that was ultimately implemented
